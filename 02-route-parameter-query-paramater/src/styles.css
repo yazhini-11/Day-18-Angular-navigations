@@ -1,0 +1,62 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;800&display=swap');
+
+:root { --ink: #1b1f3b; --muted: #5b6079; --brand: #4338ca; --brand-dark: #312e81; --line: #e3e5f0; }
+* { box-sizing: border-box; }
+body {
+  margin: 0; min-height: 100vh; color: var(--ink);
+  font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+  background: linear-gradient(180deg, #312e81 0 15rem, #f4f5fb 15rem);
+}
+header { padding: 1.5rem; max-width: 62rem; margin: auto; }
+header a { color: #fff; font-weight: 800; font-size: 1.25rem; text-decoration: none; }
+main {
+  max-width: 62rem; margin: 1rem auto 3rem; padding: 2rem;
+  width: calc(100% - 2rem); background: #fff; border-radius: 1.25rem;
+  box-shadow: 0 1.5rem 3rem rgb(27 31 59 / 0.18);
+}
+h1 { margin: 0 0 1.5rem; font-size: 2rem; font-weight: 800; }
+label { display: block; margin-bottom: 1rem; color: var(--muted); font-weight: 600; }
+input, select {
+  display: block; margin-top: 0.4rem; width: min(100%, 20rem); padding: 0.7rem 0.9rem;
+  font: inherit; color: var(--ink); background: #fff; border: 1.5px solid var(--line); border-radius: 0.6rem;
+}
+button {
+  font: inherit; font-weight: 600; color: #fff; background: var(--brand);
+  border: 0; border-radius: 0.6rem; padding: 0.75rem 1.4rem; cursor: pointer;
+}
+button:hover { background: var(--brand-dark); }
+:focus-visible { outline: 3px solid #f59e0b; outline-offset: 2px; }
+a { color: var(--brand); font-weight: 600; }
+
+ul {
+  list-style: none; padding: 0; margin: 1.5rem 0 0; display: grid; gap: 1rem;
+  grid-template-columns: repeat(auto-fill, minmax(15rem, 1fr));
+}
+li {
+  position: relative; padding: 1.25rem; color: var(--muted);
+  border: 1.5px solid var(--line); border-left: 0.4rem solid var(--brand); border-radius: 0.8rem;
+  transition: transform 0.15s, box-shadow 0.15s;
+}
+li:has(a):hover { transform: translateY(-3px); box-shadow: 0 0.75rem 1.5rem rgb(67 56 202 / 0.18); }
+li a { display: block; color: var(--ink); font-size: 1.15rem; text-decoration: none; margin-bottom: 0.25rem; }
+li a::after { content: ''; position: absolute; inset: 0; }
+h1 ~ p { padding: 0.75rem 0; margin: 0; border-bottom: 1px solid var(--line); }
+h1 ~ button { margin: 1.5rem 0 0.5rem; }
+h1 ~ p:last-child { border: 0; margin-top: 1rem; }
+
+@media (prefers-reduced-motion: reduce) { li { transition: none; } }
+
+.tiles { display: grid; gap: 0.75rem; grid-template-columns: repeat(auto-fit, minmax(8rem, 1fr)); margin-bottom: 1.5rem; }
+.tiles a { padding: 1rem; border-radius: 0.8rem; background: #eef0fd; text-decoration: none; color: var(--brand-dark); }
+.tiles strong { display: block; font-size: 2rem; font-weight: 800; }
+.tiles a.on { background: var(--brand); color: #fff; }
+.avatar {
+  display: grid; place-items: center; width: 3rem; height: 3rem; margin-bottom: 0.75rem;
+  border-radius: 50%; color: #fff; font-weight: 800; font-size: 1.25rem;
+  background: linear-gradient(135deg, #6366f1, #db2777);
+}
+.avatar.big { width: 5rem; height: 5rem; font-size: 2rem; }
+.badge {
+  display: table; margin-top: 0.75rem; padding: 0.2rem 0.7rem; border-radius: 1rem;
+  background: #fce7f3; color: #9d174d; font-size: 0.8rem; font-weight: 600;
+}

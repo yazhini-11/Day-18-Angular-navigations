@@ -1,0 +1,10 @@
+body { margin: 0; font-family: system-ui, sans-serif; color: #1b1f3b; background: #f4f5fb; }
+header { display: flex; flex-wrap: wrap; align-items: center; gap: 0.75rem; padding: 0.9rem 1.5rem; background: #312e81; color: #fff; }
+header a { color: #c7d2fe; text-decoration: none; padding: 0.5rem 0.9rem; border-radius: 0.5rem; }
+header a.active { background: #fff; color: #312e81; font-weight: 700; }
+header span { margin-left: auto; }
+main { max-width: 34rem; margin: 2.5rem auto; padding: 2rem; background: #fff; border-radius: 1rem; box-shadow: 0 1rem 2rem rgb(27 31 59 / 0.1); }
+input { font: inherit; padding: 0.6rem; margin: 0 0.5rem 0.75rem; border: 1px solid #c7cade; border-radius: 0.5rem; }
+button { font: inherit; padding: 0.6rem 1.1rem; margin-right: 0.5rem; border: 0; border-radius: 0.5rem; background: #4338ca; color: #fff; cursor: pointer; }
+header button { background: #db2777; }
+.warn { padding: 0.75rem; border-radius: 0.5rem; background: #fee2e2; color: #991b1b; }
